@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-26T20:46:40.333Z",
+  "updatedAt": "2026-11-29T22:24:20.194Z",
   "events": [
     {
       "espnId": "600062700",
       "name": "UFC Fight Night: Adesanya vs Magomedov",
       "source": "BestFightOdds (FanDuel)",
-      "capturedAt": "2026-11-26T20:46:40.333Z",
+      "capturedAt": "2026-11-29T22:24:20.194Z",
       "lines": [
         {
           "fighter": "Israel Adesanya",
@@ -104,20 +104,20 @@
           "moneyline": 142
         },
         {
-          "fighter": "Ivan Gnizditskiy",
-          "moneyline": 102
-        },
-        {
-          "fighter": "Uran Satybaldiev",
-          "moneyline": -130
-        },
-        {
           "fighter": "Elves Brener",
           "moneyline": 116
         },
         {
           "fighter": "Mateusz Rebecki",
           "moneyline": -148
+        },
+        {
+          "fighter": "Ivan Gnizditskiy",
+          "moneyline": 102
+        },
+        {
+          "fighter": "Uran Satybaldiev",
+          "moneyline": -130
         }
       ]
     },
@@ -125,7 +125,7 @@
       "espnId": "600061401",
       "name": "UFC 335: Oliveira vs. Lopes",
       "source": "BestFightOdds (FanDuel)",
-      "capturedAt": "2026-11-26T20:46:40.333Z",
+      "capturedAt": "2026-11-29T22:24:20.194Z",
       "lines": [
         {
           "fighter": "Alex Pereira",
