@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-30T17:58:27.449Z",
+  "updatedAt": "2026-12-01T08:23:48.797Z",
   "events": [
     {
       "espnId": "600062700",
       "name": "UFC Fight Night: Adesanya vs Magomedov",
       "source": "BestFightOdds (FanDuel)",
-      "capturedAt": "2026-11-30T17:58:27.449Z",
+      "capturedAt": "2026-12-01T08:23:48.797Z",
       "lines": [
         {
           "fighter": "Israel Adesanya",
@@ -33,11 +33,11 @@
         },
         {
           "fighter": "Islam Dulatov",
-          "moneyline": -192
+          "moneyline": -174
         },
         {
           "fighter": "Levan Chokheli",
-          "moneyline": 148
+          "moneyline": 136
         },
         {
           "fighter": "Akbar Abdullaev",
@@ -125,7 +125,7 @@
       "espnId": "600061401",
       "name": "UFC 335: Oliveira vs. Lopes",
       "source": "BestFightOdds (FanDuel)",
-      "capturedAt": "2026-11-30T17:58:27.449Z",
+      "capturedAt": "2026-12-01T08:23:48.797Z",
       "lines": [
         {
           "fighter": "Alex Pereira",
