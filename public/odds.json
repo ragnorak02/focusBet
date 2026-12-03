@@ -1,36 +1,42 @@
 {
-  "updatedAt": "2026-12-02T07:27:17.325Z",
+  "updatedAt": "2026-12-03T09:41:16.599Z",
   "events": [
     {
       "espnId": "600062700",
       "name": "UFC Fight Night: Adesanya vs Magomedov",
-      "source": "BestFightOdds (FanDuel, BetWay, Caesars, BetRivers)",
-      "capturedAt": "2026-12-02T07:27:17.325Z",
+      "source": "BestFightOdds (FanDuel, BetRivers, BetWay, Caesars, Unibet)",
+      "capturedAt": "2026-12-03T09:41:16.599Z",
       "lines": [
         {
           "fighter": "Israel Adesanya",
-          "moneyline": -178,
+          "moneyline": -166,
           "draw": 5000,
           "ko": 250,
-          "sub": 3000,
-          "dec": 180,
-          "koSub": 225
+          "sub": 3300,
+          "dec": 200
         },
         {
           "fighter": "Shara Magomedov",
-          "moneyline": 138,
-          "ko": 370,
+          "moneyline": 130,
+          "ko": 380,
           "sub": 4000,
-          "dec": 350,
-          "koSub": 300
+          "dec": 300
+        },
+        {
+          "fighter": "Israel Adesanya",
+          "moneyline": -167
+        },
+        {
+          "fighter": "Roman Kopylov",
+          "moneyline": 135
         },
         {
           "fighter": "Ian Machado Garry",
           "moneyline": -178,
-          "draw": 6000,
-          "ko": 350,
-          "sub": 2000,
-          "dec": 130,
+          "draw": 5000,
+          "ko": 400,
+          "sub": 1800,
+          "dec": 135,
           "koSub": 275
         },
         {
@@ -38,93 +44,91 @@
           "moneyline": 138,
           "ko": 1300,
           "sub": 550,
-          "dec": 330,
+          "dec": 300,
           "koSub": 300
         },
         {
           "fighter": "Islam Dulatov",
-          "moneyline": -174,
-          "draw": 4500,
-          "ko": 116,
-          "sub": 1100,
-          "dec": 600,
+          "moneyline": -178,
+          "draw": 5000,
+          "ko": 120,
+          "sub": 900,
+          "dec": 700,
           "koSub": -110
         },
         {
           "fighter": "Levan Chokheli",
-          "moneyline": 136,
-          "ko": 245,
-          "sub": 1900,
-          "dec": 650,
+          "moneyline": 138,
+          "ko": 220,
+          "sub": 1800,
+          "dec": 850,
           "koSub": 200
         },
         {
           "fighter": "Gabriel Santos",
-          "moneyline": 110,
-          "draw": 4500,
-          "ko": 575,
+          "moneyline": 104,
+          "draw": 5000,
+          "ko": 500,
           "sub": 500,
-          "dec": 350,
+          "dec": 390,
           "koSub": 200
         },
         {
           "fighter": "Luke Riley",
-          "moneyline": -140,
-          "ko": 190,
+          "moneyline": -132,
+          "ko": 210,
           "sub": 1800,
-          "dec": 330,
+          "dec": 340,
           "koSub": 163
         },
         {
           "fighter": "Akbar Abdullaev",
-          "moneyline": -340,
-          "draw": 4500,
-          "ko": -106,
-          "sub": 1500,
-          "dec": 275,
+          "moneyline": -350,
+          "draw": 5000,
+          "ko": -105,
+          "sub": 1300,
+          "dec": 310,
           "koSub": -120
         },
         {
           "fighter": "Mairon Santos",
-          "moneyline": 250,
-          "ko": 575,
-          "sub": 2000,
-          "dec": 650,
+          "moneyline": 255,
+          "ko": 550,
+          "sub": 2700,
+          "dec": 700,
           "koSub": 450
         },
         {
           "fighter": "Ion Cutelaba",
-          "moneyline": 146,
-          "draw": 4500,
-          "ko": 480,
-          "sub": 1400,
-          "dec": 340,
+          "moneyline": 154,
+          "draw": 5000,
+          "ko": 500,
+          "sub": 1700,
+          "dec": 370,
           "koSub": 240
         },
         {
           "fighter": "Magomed Tuchalov",
-          "moneyline": -188,
-          "ko": 255,
-          "sub": 320,
-          "dec": 460,
+          "moneyline": -200,
+          "ko": 250,
+          "sub": 300,
+          "dec": 480,
           "koSub": 120
         },
         {
           "fighter": "Abdul Hussein",
-          "moneyline": -188,
-          "draw": 6000
+          "moneyline": -196,
+          "draw": 5000,
+          "ko": 500,
+          "sub": 360,
+          "dec": 210
         },
         {
           "fighter": "Hecher Sosa",
-          "moneyline": 146
-        },
-        {
-          "fighter": "Anvarbek Daniyalbekov",
-          "moneyline": -245
-        },
-        {
-          "fighter": "Robert Bryczek",
-          "moneyline": 186
+          "moneyline": 152,
+          "ko": 550,
+          "sub": 1500,
+          "dec": 330
         },
         {
           "fighter": "Bruno Silva",
@@ -136,6 +140,23 @@
           "moneyline": -150
         },
         {
+          "fighter": "Elves Brener",
+          "moneyline": 108,
+          "draw": 5000,
+          "ko": 460,
+          "sub": 650,
+          "dec": 370,
+          "koSub": 295
+        },
+        {
+          "fighter": "Mateusz Rebecki",
+          "moneyline": -138,
+          "ko": 490,
+          "sub": 490,
+          "dec": 250,
+          "koSub": 220
+        },
+        {
           "fighter": "Matthieu Duclos",
           "moneyline": -150,
           "draw": 6000
@@ -143,15 +164,6 @@
         {
           "fighter": "Modestino Rodrigues",
           "moneyline": 118
-        },
-        {
-          "fighter": "Elves Brener",
-          "moneyline": 116,
-          "draw": 6000
-        },
-        {
-          "fighter": "Mateusz Rebecki",
-          "moneyline": -148
         },
         {
           "fighter": "Mahammadali Osmanli",
@@ -172,21 +184,37 @@
           "moneyline": -184
         },
         {
+          "fighter": "Anvarbek Daniyalbekov",
+          "moneyline": -245
+        },
+        {
+          "fighter": "Robert Bryczek",
+          "moneyline": 186
+        },
+        {
           "fighter": "Ivan Gnizditskiy",
-          "moneyline": 114,
-          "draw": 6000
+          "moneyline": 118,
+          "draw": 5000,
+          "ko": 260,
+          "sub": 1100,
+          "dec": 550,
+          "koSub": 210
         },
         {
           "fighter": "Uran Satybaldiev",
-          "moneyline": -146
+          "moneyline": -150,
+          "ko": 260,
+          "sub": 400,
+          "dec": 500,
+          "koSub": 123
         }
       ]
     },
     {
       "espnId": "600061401",
       "name": "UFC 335: Oliveira vs. Lopes",
-      "source": "BestFightOdds (FanDuel, Kalshi)",
-      "capturedAt": "2026-12-02T07:27:17.325Z",
+      "source": "BestFightOdds (FanDuel, Kalshi, BetWay)",
+      "capturedAt": "2026-12-03T09:41:16.599Z",
       "lines": [
         {
           "fighter": "Charles Oliveira",
@@ -197,28 +225,52 @@
           "moneyline": 126
         },
         {
-          "fighter": "Brandon Moreno",
-          "moneyline": -219
-        },
-        {
-          "fighter": "Charles Johnson",
-          "moneyline": 173
-        },
-        {
-          "fighter": "Ethyn Ewing",
-          "moneyline": -277
-        },
-        {
-          "fighter": "Kyler Phillips",
-          "moneyline": 217
-        },
-        {
           "fighter": "Alex Pereira",
           "moneyline": 158
         },
         {
           "fighter": "Sergei Pavlovich",
           "moneyline": -205
+        },
+        {
+          "fighter": "Brandon Moreno",
+          "moneyline": -291
+        },
+        {
+          "fighter": "Charles Johnson",
+          "moneyline": 118
+        },
+        {
+          "fighter": "Ethyn Ewing",
+          "moneyline": -291
+        },
+        {
+          "fighter": "Kyler Phillips",
+          "moneyline": 198
+        },
+        {
+          "fighter": "Chris Ewert",
+          "moneyline": 312
+        },
+        {
+          "fighter": "Damian Pinas",
+          "moneyline": -459
+        },
+        {
+          "fighter": "Jacqueline Cavalcanti",
+          "moneyline": 105
+        },
+        {
+          "fighter": "Michelle Montague",
+          "moneyline": -183
+        },
+        {
+          "fighter": "Junior Tafa",
+          "moneyline": 275
+        },
+        {
+          "fighter": "Quentin Pasley",
+          "moneyline": -400
         }
       ]
     },
