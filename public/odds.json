@@ -1,44 +1,44 @@
 {
-  "updatedAt": "2026-12-05T00:27:19.361Z",
+  "updatedAt": "2026-12-05T10:00:21.620Z",
   "events": [
     {
       "espnId": "600062700",
       "name": "UFC Fight Night: Adesanya vs Kopylov",
       "source": "BestFightOdds (FanDuel, BetWay, BetRivers)",
-      "capturedAt": "2026-12-05T00:27:19.361Z",
+      "capturedAt": "2026-12-05T10:00:21.620Z",
       "lines": [
         {
           "fighter": "Israel Adesanya",
-          "moneyline": -178,
+          "moneyline": -168,
           "draw": 5000,
-          "ko": 230,
-          "sub": 3000,
+          "ko": 240,
+          "sub": 3300,
           "dec": 180,
           "koSub": 200
         },
         {
           "fighter": "Roman Kopylov",
-          "moneyline": 150,
-          "ko": 250,
-          "sub": 2200,
+          "moneyline": 142,
+          "ko": 240,
+          "sub": 2000,
           "dec": 750,
           "koSub": 200
         },
         {
           "fighter": "Ian Machado Garry",
-          "moneyline": -166,
+          "moneyline": -154,
           "draw": 5000,
           "ko": 400,
-          "sub": 1800,
-          "dec": 135,
+          "sub": 2000,
+          "dec": 145,
           "koSub": 275
         },
         {
           "fighter": "Yaroslav Amosov",
-          "moneyline": 140,
+          "moneyline": 130,
           "ko": 1300,
           "sub": 550,
-          "dec": 300,
+          "dec": 280,
           "koSub": 300
         },
         {
@@ -77,16 +77,16 @@
         },
         {
           "fighter": "Akbar Abdullaev",
-          "moneyline": -330,
+          "moneyline": -320,
           "draw": 5000,
           "ko": 120,
           "sub": 1300,
-          "dec": 240,
+          "dec": 250,
           "koSub": -120
         },
         {
           "fighter": "Mairon Santos",
-          "moneyline": 265,
+          "moneyline": 260,
           "ko": 550,
           "sub": 2500,
           "dec": 600,
@@ -94,70 +94,70 @@
         },
         {
           "fighter": "Ion Cutelaba",
-          "moneyline": 144,
+          "moneyline": 150,
           "draw": 5000,
-          "ko": 490,
+          "ko": 500,
           "sub": 1100,
-          "dec": 380,
+          "dec": 390,
           "koSub": 240
         },
         {
           "fighter": "Magomed Tuchalov",
-          "moneyline": -172,
+          "moneyline": -178,
           "ko": 260,
           "sub": 310,
-          "dec": 500,
+          "dec": 480,
           "koSub": 120
         },
         {
           "fighter": "Ivan Gnizditskiy",
-          "moneyline": 124,
+          "moneyline": 128,
           "draw": 5000,
-          "ko": 260,
+          "ko": 270,
           "sub": 1200,
           "dec": 550,
           "koSub": 120
         },
         {
           "fighter": "Uran Satybaldiev",
-          "moneyline": -144,
-          "ko": 260,
+          "moneyline": -152,
+          "ko": 250,
           "sub": 410,
           "dec": 490,
           "koSub": 175
         },
         {
           "fighter": "Abdul Hussein",
-          "moneyline": -184,
+          "moneyline": -196,
           "draw": 5000,
           "ko": 500,
           "sub": 360,
-          "dec": 210,
+          "dec": 200,
           "koSub": 175
         },
         {
           "fighter": "Hecher Sosa",
-          "moneyline": 154,
-          "ko": 550,
-          "sub": 1500,
-          "dec": 330,
+          "moneyline": 164,
+          "ko": 650,
+          "sub": 1900,
+          "dec": 300,
           "koSub": 350
         },
         {
           "fighter": "Elves Brener",
-          "moneyline": 112,
+          "moneyline": 118,
           "draw": 5000,
           "ko": 460,
-          "sub": 650,
-          "dec": 370,
+          "sub": 700,
+          "dec": 380,
           "koSub": 240
         },
         {
           "fighter": "Mateusz Rebecki",
-          "moneyline": -132,
-          "ko": 490,
-          "sub": 490,
-          "dec": 250,
+          "moneyline": -138,
+          "ko": 480,
+          "sub": 550,
+          "dec": 220,
           "koSub": 225
         },
         {
@@ -251,7 +251,7 @@
       "espnId": "600061401",
       "name": "UFC 335: Oliveira vs. Lopes",
       "source": "BestFightOdds (Kalshi, BetRivers, FanDuel, BetWay)",
-      "capturedAt": "2026-12-05T00:27:19.361Z",
+      "capturedAt": "2026-12-05T10:00:21.620Z",
       "lines": [
         {
           "fighter": "Nilson Rojas",
@@ -259,7 +259,7 @@
         },
         {
           "fighter": "Roque Conceicao",
-          "moneyline": -264
+          "moneyline": -251
         },
         {
           "fighter": "Chase Hooper",
@@ -275,7 +275,7 @@
         },
         {
           "fighter": "Cody Haddon",
-          "moneyline": -341
+          "moneyline": -361
         },
         {
           "fighter": "Charles Oliveira",
@@ -287,7 +287,7 @@
         },
         {
           "fighter": "Angela Hill",
-          "moneyline": 217
+          "moneyline": 198
         },
         {
           "fighter": "Shanelle Dyer",
@@ -323,7 +323,7 @@
         },
         {
           "fighter": "Charles Johnson",
-          "moneyline": 173
+          "moneyline": 181
         },
         {
           "fighter": "Ethyn Ewing",
@@ -331,15 +331,15 @@
         },
         {
           "fighter": "Kyler Phillips",
-          "moneyline": 217
+          "moneyline": 228
         },
         {
           "fighter": "Chris Ewert",
-          "moneyline": 372
+          "moneyline": 350
         },
         {
           "fighter": "Damian Pinas",
-          "moneyline": -721
+          "moneyline": -611
         }
       ]
     },
