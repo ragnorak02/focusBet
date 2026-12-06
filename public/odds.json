@@ -1,44 +1,44 @@
 {
-  "updatedAt": "2026-12-05T19:44:04.410Z",
+  "updatedAt": "2026-12-06T01:23:30.973Z",
   "events": [
     {
       "espnId": "600062700",
       "name": "UFC Fight Night: Adesanya vs Kopylov",
       "source": "BestFightOdds (FanDuel, BetWay, BetRivers)",
-      "capturedAt": "2026-12-05T19:44:04.410Z",
+      "capturedAt": "2026-12-06T01:23:30.973Z",
       "lines": [
         {
           "fighter": "Israel Adesanya",
-          "moneyline": -154,
+          "moneyline": -164,
           "draw": 5000,
-          "ko": 270,
-          "sub": 3300,
-          "dec": 185,
+          "ko": 260,
+          "sub": 3000,
+          "dec": 175,
           "koSub": 200
         },
         {
           "fighter": "Roman Kopylov",
-          "moneyline": 130,
+          "moneyline": 138,
           "ko": 230,
           "sub": 2000,
-          "dec": 650,
+          "dec": 750,
           "koSub": 200
         },
         {
           "fighter": "Ian Machado Garry",
-          "moneyline": -142,
+          "moneyline": -152,
           "draw": 5000,
           "ko": 400,
           "sub": 1900,
-          "dec": 160,
+          "dec": 150,
           "koSub": 275
         },
         {
           "fighter": "Yaroslav Amosov",
-          "moneyline": 120,
+          "moneyline": 128,
           "ko": 1200,
           "sub": 500,
-          "dec": 270,
+          "dec": 290,
           "koSub": 300
         },
         {
@@ -250,36 +250,52 @@
     {
       "espnId": "600061401",
       "name": "UFC 335: Oliveira vs. Lopes",
-      "source": "BestFightOdds (Kalshi, BetRivers, FanDuel, Caesars)",
-      "capturedAt": "2026-12-05T19:44:04.410Z",
+      "source": "BestFightOdds (FanDuel, Kalshi)",
+      "capturedAt": "2026-12-06T01:23:30.973Z",
       "lines": [
         {
-          "fighter": "Nilson Rojas",
-          "moneyline": 165
+          "fighter": "Junior Tafa",
+          "moneyline": 280
         },
         {
-          "fighter": "Roque Conceicao",
-          "moneyline": -229
+          "fighter": "Quentin Pasley",
+          "moneyline": -390
         },
         {
           "fighter": "Chase Hooper",
-          "moneyline": 195
+          "moneyline": 180
         },
         {
           "fighter": "Chris Padilla",
-          "moneyline": -250
+          "moneyline": -235
         },
         {
           "fighter": "Chris Gutierrez",
-          "moneyline": 228
+          "moneyline": 240
         },
         {
           "fighter": "Cody Haddon",
-          "moneyline": -307
+          "moneyline": -330
+        },
+        {
+          "fighter": "Jacqueline Cavalcanti",
+          "moneyline": 118
+        },
+        {
+          "fighter": "Michelle Montague",
+          "moneyline": -150
+        },
+        {
+          "fighter": "Nilson Rojas",
+          "moneyline": 200
+        },
+        {
+          "fighter": "Roque Conceicao",
+          "moneyline": -265
         },
         {
           "fighter": "Chris Ewert",
-          "moneyline": 330
+          "moneyline": 372
         },
         {
           "fighter": "Damian Pinas",
@@ -295,11 +311,11 @@
         },
         {
           "fighter": "Angela Hill",
-          "moneyline": 198
+          "moneyline": 152
         },
         {
           "fighter": "Shanelle Dyer",
-          "moneyline": -323
+          "moneyline": -277
         },
         {
           "fighter": "Alex Pereira",
@@ -324,22 +340,6 @@
         {
           "fighter": "Kyler Phillips",
           "moneyline": 215
-        },
-        {
-          "fighter": "Jacqueline Cavalcanti",
-          "moneyline": 118
-        },
-        {
-          "fighter": "Michelle Montague",
-          "moneyline": -149
-        },
-        {
-          "fighter": "Junior Tafa",
-          "moneyline": 280
-        },
-        {
-          "fighter": "Quentin Pasley",
-          "moneyline": -360
         }
       ]
     },
