@@ -1,19 +1,35 @@
 {
-  "updatedAt": "2026-12-06T09:43:52.710Z",
+  "updatedAt": "2026-12-06T18:25:39.676Z",
   "events": [
     {
       "espnId": "600061401",
       "name": "UFC 335: Oliveira vs. Lopes",
-      "source": "BestFightOdds (FanDuel, Kalshi)",
-      "capturedAt": "2026-12-06T09:43:52.710Z",
+      "source": "BestFightOdds (Kalshi, BetRivers, FanDuel)",
+      "capturedAt": "2026-12-06T18:25:39.676Z",
       "lines": [
         {
-          "fighter": "Junior Tafa",
-          "moneyline": 280
+          "fighter": "Angela Hill",
+          "moneyline": 207
         },
         {
-          "fighter": "Quentin Pasley",
-          "moneyline": -390
+          "fighter": "Shanelle Dyer",
+          "moneyline": -264
+        },
+        {
+          "fighter": "John Yannis",
+          "moneyline": 150
+        },
+        {
+          "fighter": "Malcolm Wellmaker",
+          "moneyline": -186
+        },
+        {
+          "fighter": "Jared Gordon",
+          "moneyline": 205
+        },
+        {
+          "fighter": "King Green",
+          "moneyline": -265
         },
         {
           "fighter": "Chase Hooper",
@@ -32,6 +48,14 @@
           "moneyline": -330
         },
         {
+          "fighter": "Junior Tafa",
+          "moneyline": 280
+        },
+        {
+          "fighter": "Quentin Pasley",
+          "moneyline": -390
+        },
+        {
           "fighter": "Jacqueline Cavalcanti",
           "moneyline": 118
         },
@@ -41,19 +65,19 @@
         },
         {
           "fighter": "Nilson Rojas",
-          "moneyline": 200
+          "moneyline": 180
         },
         {
           "fighter": "Roque Conceicao",
-          "moneyline": -265
+          "moneyline": -235
         },
         {
           "fighter": "Chris Ewert",
-          "moneyline": 623
+          "moneyline": 572
         },
         {
           "fighter": "Damian Pinas",
-          "moneyline": -721
+          "moneyline": -791
         },
         {
           "fighter": "Charles Oliveira",
@@ -62,14 +86,6 @@
         {
           "fighter": "Diego Lopes",
           "moneyline": 126
-        },
-        {
-          "fighter": "Angela Hill",
-          "moneyline": 198
-        },
-        {
-          "fighter": "Shanelle Dyer",
-          "moneyline": -264
         },
         {
           "fighter": "Alex Pereira",
@@ -81,11 +97,11 @@
         },
         {
           "fighter": "Brandon Moreno",
-          "moneyline": -220
+          "moneyline": -245
         },
         {
           "fighter": "Charles Johnson",
-          "moneyline": 168
+          "moneyline": 186
         },
         {
           "fighter": "Ethyn Ewing",
