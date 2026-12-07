@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-06T18:25:39.676Z",
+  "updatedAt": "2026-12-07T01:39:37.215Z",
   "events": [
     {
       "espnId": "600061401",
       "name": "UFC 335: Oliveira vs. Lopes",
-      "source": "BestFightOdds (Kalshi, BetRivers, FanDuel)",
-      "capturedAt": "2026-12-06T18:25:39.676Z",
+      "source": "BestFightOdds (FanDuel)",
+      "capturedAt": "2026-12-07T01:39:37.215Z",
       "lines": [
         {
-          "fighter": "Angela Hill",
-          "moneyline": 207
-        },
-        {
-          "fighter": "Shanelle Dyer",
-          "moneyline": -264
-        },
-        {
-          "fighter": "John Yannis",
-          "moneyline": 150
-        },
-        {
-          "fighter": "Malcolm Wellmaker",
-          "moneyline": -186
-        },
-        {
           "fighter": "Jared Gordon",
-          "moneyline": 205
+          "moneyline": 200
         },
         {
           "fighter": "King Green",
           "moneyline": -265
+        },
+        {
+          "fighter": "Angela Hill",
+          "moneyline": 215
+        },
+        {
+          "fighter": "Shanelle Dyer",
+          "moneyline": -290
+        },
+        {
+          "fighter": "Chris Ewert",
+          "moneyline": 520
+        },
+        {
+          "fighter": "Damian Pinas",
+          "moneyline": -900
         },
         {
           "fighter": "Chase Hooper",
@@ -46,6 +46,14 @@
         {
           "fighter": "Cody Haddon",
           "moneyline": -330
+        },
+        {
+          "fighter": "John Yannis",
+          "moneyline": 146
+        },
+        {
+          "fighter": "Malcolm Wellmaker",
+          "moneyline": -188
         },
         {
           "fighter": "Junior Tafa",
@@ -72,20 +80,12 @@
           "moneyline": -235
         },
         {
-          "fighter": "Chris Ewert",
-          "moneyline": 572
-        },
-        {
-          "fighter": "Damian Pinas",
-          "moneyline": -791
-        },
-        {
           "fighter": "Charles Oliveira",
-          "moneyline": -162
+          "moneyline": -150
         },
         {
           "fighter": "Diego Lopes",
-          "moneyline": 126
+          "moneyline": 118
         },
         {
           "fighter": "Alex Pereira",
