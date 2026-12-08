@@ -1,27 +1,44 @@
 {
-  "updatedAt": "2026-12-08T01:03:15.522Z",
+  "updatedAt": "2026-12-08T12:40:42.215Z",
   "events": [
     {
       "espnId": "600061401",
       "name": "UFC 335: Oliveira vs. Lopes",
-      "source": "BestFightOdds (FanDuel, Unibet)",
-      "capturedAt": "2026-12-08T01:03:15.522Z",
+      "source": "BestFightOdds (FanDuel, BetWay)",
+      "capturedAt": "2026-12-08T12:40:42.215Z",
       "lines": [
         {
           "fighter": "Jared Gordon",
-          "moneyline": 186
+          "moneyline": 200,
+          "draw": 5000,
+          "ko": 480,
+          "sub": 2200,
+          "dec": 500,
+          "koSub": 350
         },
         {
           "fighter": "King Green",
-          "moneyline": -245
+          "moneyline": -265,
+          "ko": 180,
+          "sub": 600,
+          "dec": 270,
+          "koSub": 105
         },
         {
           "fighter": "Chris Ewert",
-          "moneyline": 520
+          "moneyline": 560,
+          "draw": 5000,
+          "ko": 950,
+          "sub": 2200,
+          "dec": 2000
         },
         {
           "fighter": "Damian Pinas",
-          "moneyline": -900
+          "moneyline": -1000,
+          "ko": -320,
+          "sub": 750,
+          "dec": 1200,
+          "koSub": -649
         },
         {
           "fighter": "Chase Hooper",
@@ -32,20 +49,20 @@
           "moneyline": -200
         },
         {
-          "fighter": "Junior Tafa",
-          "moneyline": 280
-        },
-        {
-          "fighter": "Quentin Pasley",
-          "moneyline": -390
-        },
-        {
           "fighter": "Chris Gutierrez",
           "moneyline": 240
         },
         {
           "fighter": "Cody Haddon",
           "moneyline": -330
+        },
+        {
+          "fighter": "Junior Tafa",
+          "moneyline": 280
+        },
+        {
+          "fighter": "Quentin Pasley",
+          "moneyline": -390
         },
         {
           "fighter": "Jacqueline Cavalcanti",
@@ -56,20 +73,20 @@
           "moneyline": -158
         },
         {
-          "fighter": "Nilson Rojas",
-          "moneyline": 180
-        },
-        {
-          "fighter": "Roque Conceicao",
-          "moneyline": -235
-        },
-        {
           "fighter": "John Yannis",
           "moneyline": 138
         },
         {
           "fighter": "Malcolm Wellmaker",
           "moneyline": -178
+        },
+        {
+          "fighter": "Nilson Rojas",
+          "moneyline": 180
+        },
+        {
+          "fighter": "Roque Conceicao",
+          "moneyline": -235
         },
         {
           "fighter": "Angela Hill",
@@ -86,7 +103,7 @@
           "ko": 340,
           "sub": 340,
           "dec": 430,
-          "koSub": 130
+          "koSub": 120
         },
         {
           "fighter": "Diego Lopes",
@@ -94,7 +111,7 @@
           "ko": 340,
           "sub": 600,
           "dec": 600,
-          "koSub": 200
+          "koSub": 175
         },
         {
           "fighter": "Alex Pereira",
@@ -103,23 +120,32 @@
           "ko": 230,
           "sub": 2000,
           "dec": 1100,
-          "koSub": 200
+          "koSub": 175
         },
         {
           "fighter": "Sergei Pavlovich",
           "moneyline": -210,
-          "ko": -115,
-          "sub": 1900,
+          "ko": -120,
+          "sub": 1800,
           "dec": 700,
-          "koSub": -120
+          "koSub": -138
         },
         {
           "fighter": "Brandon Moreno",
-          "moneyline": -245
+          "moneyline": -250,
+          "draw": 5000,
+          "ko": 700,
+          "sub": 900,
+          "dec": -115,
+          "koSub": 300
         },
         {
           "fighter": "Charles Johnson",
-          "moneyline": 186
+          "moneyline": 190,
+          "ko": 1000,
+          "sub": 1900,
+          "dec": 300,
+          "koSub": 700
         },
         {
           "fighter": "Ethyn Ewing",
