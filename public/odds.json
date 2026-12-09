@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-09T00:28:41.824Z",
+  "updatedAt": "2026-12-09T14:01:29.328Z",
   "events": [
     {
       "espnId": "600061401",
       "name": "UFC 335: Oliveira vs. Lopes",
-      "source": "BestFightOdds (FanDuel, BetWay, Unibet, BetRivers)",
-      "capturedAt": "2026-12-09T00:28:41.824Z",
+      "source": "BestFightOdds (FanDuel, BetWay, Unibet)",
+      "capturedAt": "2026-12-09T14:01:29.328Z",
       "lines": [
         {
           "fighter": "Jared Gordon",
@@ -77,88 +77,88 @@
         },
         {
           "fighter": "Junior Tafa",
-          "moneyline": 280,
-          "draw": 4500,
-          "ko": 350,
-          "sub": 2500,
-          "dec": 1600,
+          "moneyline": 265,
+          "draw": 5000,
+          "ko": 320,
+          "sub": 3300,
+          "dec": 3300,
           "koSub": 335
         },
         {
           "fighter": "Quentin Pasley",
-          "moneyline": -390,
-          "ko": 128,
-          "sub": 210,
-          "dec": 1150,
+          "moneyline": -370,
+          "ko": 125,
+          "sub": 220,
+          "dec": 1100,
           "koSub": -250
         },
         {
           "fighter": "Jacqueline Cavalcanti",
-          "moneyline": 124,
-          "draw": 4500,
-          "ko": 650,
-          "sub": 2400,
-          "dec": 205,
+          "moneyline": 132,
+          "draw": 5000,
+          "ko": 1000,
+          "sub": 2700,
+          "dec": 190,
           "koSub": 600
         },
         {
           "fighter": "Michelle Montague",
-          "moneyline": -158,
-          "ko": 1900,
-          "sub": 285,
-          "dec": 180,
+          "moneyline": -170,
+          "ko": 2000,
+          "sub": 250,
+          "dec": 195,
           "koSub": 260
         },
         {
           "fighter": "John Yannis",
-          "moneyline": 138,
-          "draw": 4500,
-          "ko": 335,
+          "moneyline": 132,
+          "draw": 5000,
+          "ko": 380,
           "sub": 1700,
-          "dec": 390,
+          "dec": 370,
           "koSub": 295
         },
         {
           "fighter": "Malcolm Wellmaker",
-          "moneyline": -178,
-          "ko": 175,
-          "sub": 2000,
+          "moneyline": -170,
+          "ko": 170,
+          "sub": 1700,
           "dec": 310,
           "koSub": 160
         },
         {
-          "fighter": "Nilson Rojas",
-          "moneyline": 180,
-          "draw": 4500,
-          "ko": 360,
-          "sub": 2200,
-          "dec": 575,
-          "koSub": 330
-        },
-        {
-          "fighter": "Roque Conceicao",
-          "moneyline": -235,
-          "ko": 285,
-          "sub": 360,
-          "dec": 285,
-          "koSub": 123
-        },
-        {
           "fighter": "Angela Hill",
-          "moneyline": 200,
-          "draw": 4500,
-          "ko": 1300,
-          "sub": 1700,
-          "dec": 295,
+          "moneyline": 210,
+          "draw": 5000,
+          "ko": 1600,
+          "sub": 3000,
+          "dec": 270,
           "koSub": 950
         },
         {
           "fighter": "Shanelle Dyer",
-          "moneyline": -265,
-          "ko": 370,
-          "sub": 1700,
-          "dec": -110,
+          "moneyline": -280,
+          "ko": 330,
+          "sub": 2200,
+          "dec": 105,
           "koSub": 320
+        },
+        {
+          "fighter": "Nilson Rojas",
+          "moneyline": 176,
+          "draw": 5000,
+          "ko": 370,
+          "sub": 2000,
+          "dec": 550,
+          "koSub": 330
+        },
+        {
+          "fighter": "Roque Conceicao",
+          "moneyline": -230,
+          "ko": 270,
+          "sub": 380,
+          "dec": 280,
+          "koSub": 123
         },
         {
           "fighter": "Charles Oliveira",
@@ -234,7 +234,7 @@
       "espnId": "600062900",
       "name": "UFC Fight Night: Bonfim vs. Brady",
       "source": "BestFightOdds (BetRivers)",
-      "capturedAt": "2026-12-09T00:28:41.824Z",
+      "capturedAt": "2026-12-09T14:01:29.328Z",
       "lines": [
         {
           "fighter": "Gabriel Bonfim",
