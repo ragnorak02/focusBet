@@ -1,11 +1,82 @@
 {
-  "updatedAt": "2026-12-09T14:01:29.328Z",
+  "updatedAt": "2026-12-10T06:01:37.707Z",
   "events": [
+    {
+      "name": "PFL Mena",
+      "source": "BestFightOdds (Caesars)",
+      "capturedAt": "2026-12-10T06:01:37.707Z",
+      "lines": [
+        {
+          "fighter": "Abdelkrim Zouad",
+          "moneyline": 110
+        },
+        {
+          "fighter": "Badreddine Diani",
+          "moneyline": -140
+        },
+        {
+          "fighter": "Mohammad Fahmi",
+          "moneyline": 230
+        },
+        {
+          "fighter": "Ylies Djirounb",
+          "moneyline": -320
+        },
+        {
+          "fighter": "Elias Boudegzdame",
+          "moneyline": -145
+        },
+        {
+          "fighter": "Mehdi Saadi",
+          "moneyline": 115
+        },
+        {
+          "fighter": "Ahmed Albrahim",
+          "moneyline": -225
+        },
+        {
+          "fighter": "Hassan Ahmed Moustafa",
+          "moneyline": 170
+        },
+        {
+          "fighter": "Ahmed Taha",
+          "moneyline": 900
+        },
+        {
+          "fighter": "Malik Basahel",
+          "moneyline": -2000
+        },
+        {
+          "fighter": "Moaaz Altam",
+          "moneyline": 230
+        },
+        {
+          "fighter": "Talal Alqallaf",
+          "moneyline": -320
+        },
+        {
+          "fighter": "Ayoub Grimes",
+          "moneyline": 325
+        },
+        {
+          "fighter": "Hamad Marhoon",
+          "moneyline": -500
+        },
+        {
+          "fighter": "Lilia Osmani",
+          "moneyline": 1200
+        },
+        {
+          "fighter": "Zamzam Al-Hammadi",
+          "moneyline": -2800
+        }
+      ]
+    },
     {
       "espnId": "600061401",
       "name": "UFC 335: Oliveira vs. Lopes",
       "source": "BestFightOdds (FanDuel, BetWay, Unibet)",
-      "capturedAt": "2026-12-09T14:01:29.328Z",
+      "capturedAt": "2026-12-10T06:01:37.707Z",
       "lines": [
         {
           "fighter": "Jared Gordon",
@@ -43,35 +114,35 @@
         },
         {
           "fighter": "Chase Hooper",
-          "moneyline": 154,
+          "moneyline": 150,
           "draw": 5000,
           "ko": 1200,
-          "sub": 360,
-          "dec": 550,
+          "sub": 340,
+          "dec": 600,
           "koSub": 280
         },
         {
           "fighter": "Chris Padilla",
-          "moneyline": -200,
+          "moneyline": -194,
           "ko": 175,
-          "sub": 750,
-          "dec": 330,
+          "sub": 850,
+          "dec": 340,
           "koSub": 128
         },
         {
           "fighter": "Chris Gutierrez",
-          "moneyline": 260,
+          "moneyline": 255,
           "draw": 5000,
           "ko": 800,
           "sub": 2700,
-          "dec": 500,
+          "dec": 490,
           "koSub": 650
         },
         {
           "fighter": "Cody Haddon",
-          "moneyline": -360,
-          "ko": 280,
-          "sub": 750,
+          "moneyline": -350,
+          "ko": 290,
+          "sub": 700,
           "dec": 125,
           "koSub": 185
         },
@@ -80,16 +151,16 @@
           "moneyline": 265,
           "draw": 5000,
           "ko": 320,
-          "sub": 3300,
-          "dec": 3300,
+          "sub": 3500,
+          "dec": 2700,
           "koSub": 335
         },
         {
           "fighter": "Quentin Pasley",
           "moneyline": -370,
           "ko": 125,
-          "sub": 220,
-          "dec": 1100,
+          "sub": 230,
+          "dec": 1000,
           "koSub": -250
         },
         {
@@ -164,9 +235,9 @@
           "fighter": "Charles Oliveira",
           "moneyline": -154,
           "draw": 5000,
-          "ko": 340,
-          "sub": 340,
-          "dec": 430,
+          "ko": 350,
+          "sub": 350,
+          "dec": 400,
           "koSub": 120
         },
         {
@@ -234,7 +305,7 @@
       "espnId": "600062900",
       "name": "UFC Fight Night: Bonfim vs. Brady",
       "source": "BestFightOdds (BetRivers)",
-      "capturedAt": "2026-12-09T14:01:29.328Z",
+      "capturedAt": "2026-12-10T06:01:37.707Z",
       "lines": [
         {
           "fighter": "Gabriel Bonfim",
