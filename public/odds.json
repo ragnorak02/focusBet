@@ -1,66 +1,18 @@
 {
-  "updatedAt": "2026-12-10T06:01:37.707Z",
+  "updatedAt": "2026-12-11T00:56:35.915Z",
   "events": [
     {
       "name": "PFL Mena",
-      "source": "BestFightOdds (Caesars)",
-      "capturedAt": "2026-12-10T06:01:37.707Z",
+      "source": "BestFightOdds (FanDuel, Caesars, BetWay)",
+      "capturedAt": "2026-12-11T00:56:35.915Z",
       "lines": [
         {
           "fighter": "Abdelkrim Zouad",
-          "moneyline": 110
+          "moneyline": -108
         },
         {
           "fighter": "Badreddine Diani",
-          "moneyline": -140
-        },
-        {
-          "fighter": "Mohammad Fahmi",
-          "moneyline": 230
-        },
-        {
-          "fighter": "Ylies Djirounb",
-          "moneyline": -320
-        },
-        {
-          "fighter": "Elias Boudegzdame",
-          "moneyline": -145
-        },
-        {
-          "fighter": "Mehdi Saadi",
-          "moneyline": 115
-        },
-        {
-          "fighter": "Ahmed Albrahim",
-          "moneyline": -225
-        },
-        {
-          "fighter": "Hassan Ahmed Moustafa",
-          "moneyline": 170
-        },
-        {
-          "fighter": "Ahmed Taha",
-          "moneyline": 900
-        },
-        {
-          "fighter": "Malik Basahel",
-          "moneyline": -2000
-        },
-        {
-          "fighter": "Moaaz Altam",
-          "moneyline": 230
-        },
-        {
-          "fighter": "Talal Alqallaf",
-          "moneyline": -320
-        },
-        {
-          "fighter": "Ayoub Grimes",
-          "moneyline": 325
-        },
-        {
-          "fighter": "Hamad Marhoon",
-          "moneyline": -500
+          "moneyline": -108
         },
         {
           "fighter": "Lilia Osmani",
@@ -69,6 +21,62 @@
         {
           "fighter": "Zamzam Al-Hammadi",
           "moneyline": -2800
+        },
+        {
+          "fighter": "Mohammad Fahmi",
+          "moneyline": 240
+        },
+        {
+          "fighter": "Ylies Djirounb",
+          "moneyline": -295
+        },
+        {
+          "fighter": "Moaaz Altam",
+          "moneyline": 240
+        },
+        {
+          "fighter": "Talal Alqallaf",
+          "moneyline": -295
+        },
+        {
+          "fighter": "Ahmed Albrahim",
+          "moneyline": -220
+        },
+        {
+          "fighter": "Hassan Ahmed Moustafa",
+          "moneyline": 184
+        },
+        {
+          "fighter": "Elias Boudegzdame",
+          "moneyline": -118
+        },
+        {
+          "fighter": "Mehdi Saadi",
+          "moneyline": 100
+        },
+        {
+          "fighter": "Ahmed Taha",
+          "moneyline": 980
+        },
+        {
+          "fighter": "Malik Basahel",
+          "moneyline": -1800
+        },
+        {
+          "fighter": "Ayoub Grimes",
+          "moneyline": 350
+        },
+        {
+          "fighter": "Hamad Marhoon",
+          "moneyline": -450
+        },
+        {
+          "fighter": "Moaz Altadmori",
+          "moneyline": 200
+        },
+        {
+          "fighter": "Talal Alqallaf",
+          "moneyline": -275
         }
       ]
     },
@@ -76,7 +84,7 @@
       "espnId": "600061401",
       "name": "UFC 335: Oliveira vs. Lopes",
       "source": "BestFightOdds (FanDuel, BetWay, Unibet)",
-      "capturedAt": "2026-12-10T06:01:37.707Z",
+      "capturedAt": "2026-12-11T00:56:35.915Z",
       "lines": [
         {
           "fighter": "Jared Gordon",
@@ -102,7 +110,7 @@
           "ko": 1000,
           "sub": 2500,
           "dec": 1900,
-          "koSub": 850
+          "koSub": 1150
         },
         {
           "fighter": "Damian Pinas",
@@ -119,7 +127,7 @@
           "ko": 1200,
           "sub": 340,
           "dec": 600,
-          "koSub": 280
+          "koSub": 275
         },
         {
           "fighter": "Chris Padilla",
@@ -127,92 +135,92 @@
           "ko": 175,
           "sub": 850,
           "dec": 340,
-          "koSub": 128
+          "koSub": 110
         },
         {
           "fighter": "Chris Gutierrez",
-          "moneyline": 255,
+          "moneyline": 260,
           "draw": 5000,
           "ko": 800,
           "sub": 2700,
           "dec": 490,
-          "koSub": 650
+          "koSub": 700
         },
         {
           "fighter": "Cody Haddon",
-          "moneyline": -350,
-          "ko": 290,
-          "sub": 700,
-          "dec": 125,
-          "koSub": 185
+          "moneyline": -340,
+          "ko": 280,
+          "sub": 650,
+          "dec": 130,
+          "koSub": 140
         },
         {
           "fighter": "Junior Tafa",
-          "moneyline": 265,
+          "moneyline": 270,
           "draw": 5000,
           "ko": 320,
           "sub": 3500,
           "dec": 2700,
-          "koSub": 335
+          "koSub": 275
         },
         {
           "fighter": "Quentin Pasley",
-          "moneyline": -370,
+          "moneyline": -355,
           "ko": 125,
           "sub": 230,
           "dec": 1000,
-          "koSub": -250
+          "koSub": -333
         },
         {
           "fighter": "Jacqueline Cavalcanti",
-          "moneyline": 132,
+          "moneyline": 134,
           "draw": 5000,
           "ko": 1000,
           "sub": 2700,
           "dec": 190,
-          "koSub": 600
+          "koSub": 900
         },
         {
           "fighter": "Michelle Montague",
-          "moneyline": -170,
+          "moneyline": -164,
           "ko": 2000,
           "sub": 250,
           "dec": 195,
-          "koSub": 260
+          "koSub": 200
         },
         {
           "fighter": "John Yannis",
-          "moneyline": 132,
+          "moneyline": 134,
           "draw": 5000,
           "ko": 380,
           "sub": 1700,
           "dec": 370,
-          "koSub": 295
+          "koSub": 300
         },
         {
           "fighter": "Malcolm Wellmaker",
-          "moneyline": -170,
+          "moneyline": -164,
           "ko": 170,
           "sub": 1700,
           "dec": 310,
-          "koSub": 160
+          "koSub": 120
         },
         {
           "fighter": "Angela Hill",
-          "moneyline": 210,
+          "moneyline": 205,
           "draw": 5000,
           "ko": 1600,
           "sub": 3000,
           "dec": 270,
-          "koSub": 950
+          "koSub": 1200
         },
         {
           "fighter": "Shanelle Dyer",
-          "moneyline": -280,
+          "moneyline": -260,
           "ko": 330,
           "sub": 2200,
           "dec": 105,
-          "koSub": 320
+          "koSub": 275
         },
         {
           "fighter": "Nilson Rojas",
@@ -221,15 +229,15 @@
           "ko": 370,
           "sub": 2000,
           "dec": 550,
-          "koSub": 330
+          "koSub": 300
         },
         {
           "fighter": "Roque Conceicao",
-          "moneyline": -230,
+          "moneyline": -220,
           "ko": 270,
           "sub": 380,
           "dec": 280,
-          "koSub": 123
+          "koSub": 105
         },
         {
           "fighter": "Charles Oliveira",
@@ -286,10 +294,10 @@
           "fighter": "Ethyn Ewing",
           "moneyline": -290,
           "draw": 5000,
-          "ko": 230,
+          "ko": 220,
           "sub": 2200,
-          "dec": 130,
-          "koSub": 225
+          "dec": 135,
+          "koSub": 175
         },
         {
           "fighter": "Kyler Phillips",
@@ -297,7 +305,7 @@
           "ko": 1000,
           "sub": 2000,
           "dec": 350,
-          "koSub": 650
+          "koSub": 700
         }
       ]
     },
@@ -305,7 +313,7 @@
       "espnId": "600062900",
       "name": "UFC Fight Night: Bonfim vs. Brady",
       "source": "BestFightOdds (BetRivers)",
-      "capturedAt": "2026-12-10T06:01:37.707Z",
+      "capturedAt": "2026-12-11T00:56:35.915Z",
       "lines": [
         {
           "fighter": "Gabriel Bonfim",
