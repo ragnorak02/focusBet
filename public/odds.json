@@ -1,165 +1,12 @@
 {
-  "updatedAt": "2026-12-13T01:42:58.417Z",
+  "updatedAt": "2026-12-13T15:19:40.244Z",
   "events": [
     {
       "espnId": "600061401",
       "name": "UFC 335: Oliveira vs. Lopes",
-      "source": "BestFightOdds (FanDuel, BetWay, Unibet)",
-      "capturedAt": "2026-12-13T01:42:58.417Z",
+      "source": "BestFightOdds (FanDuel, BetWay)",
+      "capturedAt": "2026-12-13T15:19:40.244Z",
       "lines": [
-        {
-          "fighter": "Jared Gordon",
-          "moneyline": 184,
-          "draw": 5000,
-          "ko": 480,
-          "sub": 2200,
-          "dec": 450,
-          "koSub": 350
-        },
-        {
-          "fighter": "King Green",
-          "moneyline": -220,
-          "ko": 200,
-          "sub": 600,
-          "dec": 260,
-          "koSub": 105
-        },
-        {
-          "fighter": "Chris Ewert",
-          "moneyline": 610,
-          "draw": 5000,
-          "ko": 1000,
-          "sub": 2500,
-          "dec": 1900,
-          "koSub": 1150
-        },
-        {
-          "fighter": "Damian Pinas",
-          "moneyline": -900,
-          "ko": -330,
-          "sub": 800,
-          "dec": 1100,
-          "koSub": -649
-        },
-        {
-          "fighter": "Chase Hooper",
-          "moneyline": 138,
-          "draw": 5000,
-          "ko": 1100,
-          "sub": 320,
-          "dec": 550,
-          "koSub": 275
-        },
-        {
-          "fighter": "Chris Padilla",
-          "moneyline": -164,
-          "ko": 160,
-          "sub": 1000,
-          "dec": 390,
-          "koSub": 110
-        },
-        {
-          "fighter": "Chris Gutierrez",
-          "moneyline": 295,
-          "draw": 5000,
-          "ko": 850,
-          "sub": 5000,
-          "dec": 550,
-          "koSub": 700
-        },
-        {
-          "fighter": "Cody Haddon",
-          "moneyline": -375,
-          "ko": 300,
-          "sub": 550,
-          "dec": 120,
-          "koSub": 140
-        },
-        {
-          "fighter": "Junior Tafa",
-          "moneyline": 310,
-          "draw": 5000,
-          "ko": 350,
-          "sub": 4000,
-          "dec": 3500,
-          "koSub": 275
-        },
-        {
-          "fighter": "Quentin Pasley",
-          "moneyline": -390,
-          "ko": 115,
-          "sub": 230,
-          "dec": 1100,
-          "koSub": -333
-        },
-        {
-          "fighter": "Jacqueline Cavalcanti",
-          "moneyline": 136,
-          "draw": 5000,
-          "ko": 1000,
-          "sub": 2700,
-          "dec": 190,
-          "koSub": 900
-        },
-        {
-          "fighter": "Michelle Montague",
-          "moneyline": -162,
-          "ko": 1700,
-          "sub": 280,
-          "dec": 185,
-          "koSub": 200
-        },
-        {
-          "fighter": "John Yannis",
-          "moneyline": 136,
-          "draw": 5000,
-          "ko": 380,
-          "sub": 1700,
-          "dec": 370,
-          "koSub": 300
-        },
-        {
-          "fighter": "Malcolm Wellmaker",
-          "moneyline": -162,
-          "ko": 175,
-          "sub": 1500,
-          "dec": 310,
-          "koSub": 120
-        },
-        {
-          "fighter": "Angela Hill",
-          "moneyline": 235,
-          "draw": 5000,
-          "ko": 1600,
-          "sub": 2500,
-          "dec": 310,
-          "koSub": 1200
-        },
-        {
-          "fighter": "Shanelle Dyer",
-          "moneyline": -290,
-          "ko": 310,
-          "sub": 2200,
-          "dec": -105,
-          "koSub": 275
-        },
-        {
-          "fighter": "Nilson Rojas",
-          "moneyline": 188,
-          "draw": 5000,
-          "ko": 370,
-          "sub": 2000,
-          "dec": 600,
-          "koSub": 300
-        },
-        {
-          "fighter": "Roque Conceicao",
-          "moneyline": -225,
-          "ko": 270,
-          "sub": 380,
-          "dec": 270,
-          "koSub": 105
-        },
         {
           "fighter": "Charles Oliveira",
           "moneyline": -162,
@@ -234,7 +81,7 @@
       "espnId": "600062900",
       "name": "UFC Fight Night: Brady vs. Bonfim",
       "source": "BestFightOdds (BetRivers)",
-      "capturedAt": "2026-12-13T01:42:58.417Z",
+      "capturedAt": "2026-12-13T15:19:40.244Z",
       "lines": [
         {
           "fighter": "Gabriel Bonfim",
