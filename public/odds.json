@@ -1,87 +1,11 @@
 {
-  "updatedAt": "2026-12-13T15:19:40.244Z",
+  "updatedAt": "2026-12-15T01:07:21.478Z",
   "events": [
-    {
-      "espnId": "600061401",
-      "name": "UFC 335: Oliveira vs. Lopes",
-      "source": "BestFightOdds (FanDuel, BetWay)",
-      "capturedAt": "2026-12-13T15:19:40.244Z",
-      "lines": [
-        {
-          "fighter": "Charles Oliveira",
-          "moneyline": -162,
-          "draw": 5000,
-          "ko": 350,
-          "sub": 330,
-          "dec": 370,
-          "koSub": 120
-        },
-        {
-          "fighter": "Diego Lopes",
-          "moneyline": 136,
-          "ko": 290,
-          "sub": 900,
-          "dec": 700,
-          "koSub": 175
-        },
-        {
-          "fighter": "Alex Pereira",
-          "moneyline": 140,
-          "draw": 5000,
-          "ko": 200,
-          "sub": 2500,
-          "dec": 1000,
-          "koSub": 175
-        },
-        {
-          "fighter": "Sergei Pavlovich",
-          "moneyline": -166,
-          "ko": -110,
-          "sub": 2000,
-          "dec": 800,
-          "koSub": -138
-        },
-        {
-          "fighter": "Brandon Moreno",
-          "moneyline": -250,
-          "draw": 5000,
-          "ko": 700,
-          "sub": 900,
-          "dec": -120,
-          "koSub": 300
-        },
-        {
-          "fighter": "Charles Johnson",
-          "moneyline": 205,
-          "ko": 1100,
-          "sub": 2000,
-          "dec": 310,
-          "koSub": 700
-        },
-        {
-          "fighter": "Ethyn Ewing",
-          "moneyline": -270,
-          "draw": 5000,
-          "ko": 240,
-          "sub": 2500,
-          "dec": 120,
-          "koSub": 175
-        },
-        {
-          "fighter": "Kyler Phillips",
-          "moneyline": 220,
-          "ko": 1000,
-          "sub": 2000,
-          "dec": 350,
-          "koSub": 700
-        }
-      ]
-    },
     {
       "espnId": "600062900",
       "name": "UFC Fight Night: Brady vs. Bonfim",
       "source": "BestFightOdds (BetRivers)",
-      "capturedAt": "2026-12-13T15:19:40.244Z",
+      "capturedAt": "2026-12-15T01:07:21.478Z",
       "lines": [
         {
           "fighter": "Gabriel Bonfim",
