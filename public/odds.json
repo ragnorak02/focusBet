@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-15T01:07:21.478Z",
+  "updatedAt": "2026-12-15T21:02:14.830Z",
   "events": [
     {
       "espnId": "600062900",
       "name": "UFC Fight Night: Brady vs. Bonfim",
-      "source": "BestFightOdds (BetRivers)",
-      "capturedAt": "2026-12-15T01:07:21.478Z",
+      "source": "BestFightOdds (FanDuel)",
+      "capturedAt": "2026-12-15T21:02:14.830Z",
       "lines": [
         {
           "fighter": "Gabriel Bonfim",
-          "moneyline": -157
+          "moneyline": -164
         },
         {
           "fighter": "Sean Brady",
-          "moneyline": 120
+          "moneyline": 128
         }
       ]
     },
