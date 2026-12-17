@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-16T19:44:21.187Z",
+  "updatedAt": "2026-12-17T01:14:05.956Z",
   "events": [
     {
       "espnId": "600061422",
       "name": "PFL Lyon: Lapilus vs. McKee",
       "source": "BestFightOdds (FanDuel, Caesars)",
-      "capturedAt": "2026-12-16T19:44:21.187Z",
+      "capturedAt": "2026-12-17T01:14:05.956Z",
       "lines": [
         {
           "fighter": "Mitch McKee",
@@ -65,11 +65,11 @@
         },
         {
           "fighter": "Luciano Pereira",
-          "moneyline": -200
+          "moneyline": -170
         },
         {
           "fighter": "Mauricio Partida",
-          "moneyline": 152
+          "moneyline": 132
         },
         {
           "fighter": "Adam Meskini",
@@ -125,7 +125,7 @@
       "espnId": "600062421",
       "name": "UFC Fight Night: Rodriguez vs. Garcia",
       "source": "BestFightOdds (BetRivers)",
-      "capturedAt": "2026-12-16T19:44:21.187Z",
+      "capturedAt": "2026-12-17T01:14:05.956Z",
       "lines": [
         {
           "fighter": "Steve Garcia",
@@ -141,7 +141,7 @@
       "espnId": "600062900",
       "name": "UFC Fight Night: Brady vs. Bonfim",
       "source": "BestFightOdds (FanDuel)",
-      "capturedAt": "2026-12-16T19:44:21.187Z",
+      "capturedAt": "2026-12-17T01:14:05.956Z",
       "lines": [
         {
           "fighter": "Gabriel Bonfim",
