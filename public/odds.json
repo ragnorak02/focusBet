@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-17T20:12:02.834Z",
+  "updatedAt": "2026-12-18T01:07:29.480Z",
   "events": [
     {
       "espnId": "600061422",
       "name": "PFL Lyon: Lapilus vs. McKee",
       "source": "BestFightOdds (FanDuel, Caesars)",
-      "capturedAt": "2026-12-17T20:12:02.834Z",
+      "capturedAt": "2026-12-18T01:07:29.480Z",
       "lines": [
         {
           "fighter": "Mitch McKee",
-          "moneyline": 215
+          "moneyline": 198
         },
         {
           "fighter": "Taylor Lapilus",
-          "moneyline": -290
+          "moneyline": -250
         },
         {
           "fighter": "Boris Atangana",
-          "moneyline": -250
+          "moneyline": -245
         },
         {
           "fighter": "Bryan Battle",
-          "moneyline": 190
+          "moneyline": 194
         },
         {
           "fighter": "Abdoul Abdouraguimov",
-          "moneyline": -400
+          "moneyline": -310
         },
         {
           "fighter": "Andreeas Binder",
-          "moneyline": 285
+          "moneyline": 240
         },
         {
           "fighter": "Alex Lohore",
-          "moneyline": 190
+          "moneyline": 194
         },
         {
           "fighter": "Oualy Tandia",
-          "moneyline": -250
+          "moneyline": -245
         },
         {
           "fighter": "Fabian Edwards",
@@ -89,27 +89,27 @@
         },
         {
           "fighter": "Amin Bouazza",
-          "moneyline": 154
+          "moneyline": 176
         },
         {
           "fighter": "Zakaria Hamou",
-          "moneyline": -192
+          "moneyline": -220
         },
         {
           "fighter": "Lorenzo Parente",
-          "moneyline": -184
+          "moneyline": -210
         },
         {
           "fighter": "Stiven Shehu",
-          "moneyline": 148
+          "moneyline": 168
         },
         {
           "fighter": "Baris Adiguzel",
-          "moneyline": -110
+          "moneyline": -125
         },
         {
           "fighter": "Jack Cartwright",
-          "moneyline": -110
+          "moneyline": 105
         },
         {
           "fighter": "Mathilde Aschenbrenner",
@@ -125,7 +125,7 @@
       "espnId": "600062421",
       "name": "UFC Fight Night: Rodriguez vs. Garcia",
       "source": "BestFightOdds (BetRivers)",
-      "capturedAt": "2026-12-17T20:12:02.834Z",
+      "capturedAt": "2026-12-18T01:07:29.480Z",
       "lines": [
         {
           "fighter": "Steve Garcia",
@@ -141,7 +141,7 @@
       "espnId": "600062900",
       "name": "UFC Fight Night: Brady vs. Bonfim",
       "source": "BestFightOdds (FanDuel)",
-      "capturedAt": "2026-12-17T20:12:02.834Z",
+      "capturedAt": "2026-12-18T01:07:29.480Z",
       "lines": [
         {
           "fighter": "Gabriel Bonfim",
