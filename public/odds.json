@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-18T14:35:07.106Z",
+  "updatedAt": "2026-12-18T20:15:45.781Z",
   "events": [
     {
       "espnId": "600061422",
       "name": "PFL Lyon: Lapilus vs. McKee",
-      "source": "BestFightOdds (FanDuel, Caesars)",
-      "capturedAt": "2026-12-18T14:35:07.106Z",
+      "source": "BestFightOdds (FanDuel, Unibet, BetRivers)",
+      "capturedAt": "2026-12-18T20:15:45.781Z",
       "lines": [
         {
           "fighter": "Mitch McKee",
@@ -13,14 +13,16 @@
           "draw": 5000,
           "ko": 470,
           "sub": 3300,
-          "dec": 500
+          "dec": 500,
+          "koSub": 410
         },
         {
           "fighter": "Taylor Lapilus",
           "moneyline": -250,
           "ko": 550,
           "sub": 490,
-          "dec": 125
+          "dec": 125,
+          "koSub": 235
         },
         {
           "fighter": "Boris Atangana",
@@ -69,7 +71,7 @@
         },
         {
           "fighter": "Fabian Edwards",
-          "moneyline": -235,
+          "moneyline": -230,
           "draw": 5000,
           "ko": 145,
           "sub": 2200,
@@ -77,82 +79,82 @@
         },
         {
           "fighter": "Ilian Bouafia",
-          "moneyline": 186,
+          "moneyline": 190,
           "ko": 370,
           "sub": 2200,
           "dec": 650
         },
         {
           "fighter": "Bafode Gassama",
-          "moneyline": -355
+          "moneyline": -340
         },
         {
           "fighter": "Coby Bradford",
-          "moneyline": 270
-        },
-        {
-          "fighter": "Baris Adiguzel",
-          "moneyline": -130
-        },
-        {
-          "fighter": "Jack Cartwright",
-          "moneyline": 110
+          "moneyline": 275
         },
         {
           "fighter": "Bryce Meredith",
-          "moneyline": -225
-        },
-        {
-          "fighter": "Dean Garnett",
-          "moneyline": 180
-        },
-        {
-          "fighter": "Luciano Pereira",
-          "moneyline": -168
-        },
-        {
-          "fighter": "Mauricio Partida",
-          "moneyline": 136
-        },
-        {
-          "fighter": "Adam Meskini",
-          "moneyline": 148
-        },
-        {
-          "fighter": "Brandon Brachet",
-          "moneyline": -184
-        },
-        {
-          "fighter": "Ciaran Clarke",
-          "moneyline": 118
-        },
-        {
-          "fighter": "Gocha Shainidze",
-          "moneyline": -144
-        },
-        {
-          "fighter": "Amin Bouazza",
-          "moneyline": 176
-        },
-        {
-          "fighter": "Zakaria Hamou",
           "moneyline": -220
         },
         {
+          "fighter": "Dean Garnett",
+          "moneyline": 184
+        },
+        {
+          "fighter": "Baris Adiguzel",
+          "moneyline": -148
+        },
+        {
+          "fighter": "Jack Cartwright",
+          "moneyline": 106
+        },
+        {
+          "fighter": "Luciano Pereira",
+          "moneyline": -164
+        },
+        {
+          "fighter": "Mauricio Partida",
+          "moneyline": 138
+        },
+        {
+          "fighter": "Adam Meskini",
+          "moneyline": 150
+        },
+        {
+          "fighter": "Brandon Brachet",
+          "moneyline": -178
+        },
+        {
+          "fighter": "Ciaran Clarke",
+          "moneyline": 120
+        },
+        {
+          "fighter": "Gocha Shainidze",
+          "moneyline": -142
+        },
+        {
+          "fighter": "Amin Bouazza",
+          "moneyline": 180
+        },
+        {
+          "fighter": "Zakaria Hamou",
+          "moneyline": -215
+        },
+        {
           "fighter": "Lorenzo Parente",
-          "moneyline": -210
+          "moneyline": -205
         },
         {
           "fighter": "Stiven Shehu",
-          "moneyline": 168
+          "moneyline": 172
         },
         {
           "fighter": "Mathilde Aschenbrenner",
-          "moneyline": -225
+          "moneyline": -220
         },
         {
           "fighter": "Shelda Chipito",
-          "moneyline": 176
+          "moneyline": 180
         }
       ]
     },
@@ -160,7 +162,7 @@
       "espnId": "600062421",
       "name": "UFC Fight Night: Rodriguez vs. Garcia",
       "source": "BestFightOdds (BetRivers)",
-      "capturedAt": "2026-12-18T14:35:07.106Z",
+      "capturedAt": "2026-12-18T20:15:45.781Z",
       "lines": [
         {
           "fighter": "Steve Garcia",
@@ -176,7 +178,7 @@
       "espnId": "600062900",
       "name": "UFC Fight Night: Brady vs. Bonfim",
       "source": "BestFightOdds (FanDuel)",
-      "capturedAt": "2026-12-18T14:35:07.106Z",
+      "capturedAt": "2026-12-18T20:15:45.781Z",
       "lines": [
         {
           "fighter": "Gabriel Bonfim",
