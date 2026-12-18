@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-18T01:07:29.480Z",
+  "updatedAt": "2026-12-18T07:36:01.955Z",
   "events": [
     {
       "espnId": "600061422",
       "name": "PFL Lyon: Lapilus vs. McKee",
       "source": "BestFightOdds (FanDuel, Caesars)",
-      "capturedAt": "2026-12-18T01:07:29.480Z",
+      "capturedAt": "2026-12-18T07:36:01.955Z",
       "lines": [
         {
           "fighter": "Mitch McKee",
@@ -56,6 +56,14 @@
           "moneyline": 270
         },
         {
+          "fighter": "Baris Adiguzel",
+          "moneyline": -130
+        },
+        {
+          "fighter": "Jack Cartwright",
+          "moneyline": 110
+        },
+        {
           "fighter": "Bryce Meredith",
           "moneyline": -225
         },
@@ -65,11 +73,11 @@
         },
         {
           "fighter": "Luciano Pereira",
-          "moneyline": -176
+          "moneyline": -168
         },
         {
           "fighter": "Mauricio Partida",
-          "moneyline": 142
+          "moneyline": 136
         },
         {
           "fighter": "Adam Meskini",
@@ -81,11 +89,11 @@
         },
         {
           "fighter": "Ciaran Clarke",
-          "moneyline": 134
+          "moneyline": 118
         },
         {
           "fighter": "Gocha Shainidze",
-          "moneyline": -164
+          "moneyline": -144
         },
         {
           "fighter": "Amin Bouazza",
@@ -104,14 +112,6 @@
           "moneyline": 168
         },
         {
-          "fighter": "Baris Adiguzel",
-          "moneyline": -125
-        },
-        {
-          "fighter": "Jack Cartwright",
-          "moneyline": 105
-        },
-        {
           "fighter": "Mathilde Aschenbrenner",
           "moneyline": -225
         },
@@ -125,7 +125,7 @@
       "espnId": "600062421",
       "name": "UFC Fight Night: Rodriguez vs. Garcia",
       "source": "BestFightOdds (BetRivers)",
-      "capturedAt": "2026-12-18T01:07:29.480Z",
+      "capturedAt": "2026-12-18T07:36:01.955Z",
       "lines": [
         {
           "fighter": "Steve Garcia",
@@ -141,7 +141,7 @@
       "espnId": "600062900",
       "name": "UFC Fight Night: Brady vs. Bonfim",
       "source": "BestFightOdds (FanDuel)",
-      "capturedAt": "2026-12-18T01:07:29.480Z",
+      "capturedAt": "2026-12-18T07:36:01.955Z",
       "lines": [
         {
           "fighter": "Gabriel Bonfim",
