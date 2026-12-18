@@ -1,51 +1,86 @@
 {
-  "updatedAt": "2026-12-18T07:36:01.955Z",
+  "updatedAt": "2026-12-18T14:35:07.106Z",
   "events": [
     {
       "espnId": "600061422",
       "name": "PFL Lyon: Lapilus vs. McKee",
       "source": "BestFightOdds (FanDuel, Caesars)",
-      "capturedAt": "2026-12-18T07:36:01.955Z",
+      "capturedAt": "2026-12-18T14:35:07.106Z",
       "lines": [
         {
           "fighter": "Mitch McKee",
-          "moneyline": 198
+          "moneyline": 198,
+          "draw": 5000,
+          "ko": 470,
+          "sub": 3300,
+          "dec": 500
         },
         {
           "fighter": "Taylor Lapilus",
-          "moneyline": -250
+          "moneyline": -250,
+          "ko": 550,
+          "sub": 490,
+          "dec": 125
         },
         {
           "fighter": "Boris Atangana",
-          "moneyline": -245
+          "moneyline": -250,
+          "draw": 5000,
+          "ko": 185,
+          "sub": 750,
+          "dec": 240
         },
         {
           "fighter": "Bryan Battle",
-          "moneyline": 194
+          "moneyline": 198,
+          "ko": 700,
+          "sub": 600,
+          "dec": 700
         },
         {
           "fighter": "Abdoul Abdouraguimov",
-          "moneyline": -310
+          "moneyline": -310,
+          "draw": 5000,
+          "ko": 2000,
+          "sub": 145,
+          "dec": 190
         },
         {
           "fighter": "Andreeas Binder",
-          "moneyline": 240
+          "moneyline": 240,
+          "ko": 550,
+          "sub": 1600,
+          "dec": 650
         },
         {
           "fighter": "Alex Lohore",
-          "moneyline": 194
+          "moneyline": 194,
+          "draw": 5000,
+          "ko": 420,
+          "sub": 950,
+          "dec": 850
         },
         {
           "fighter": "Oualy Tandia",
-          "moneyline": -245
+          "moneyline": -245,
+          "ko": 210,
+          "sub": 2000,
+          "dec": 160
         },
         {
           "fighter": "Fabian Edwards",
-          "moneyline": -230
+          "moneyline": -235,
+          "draw": 5000,
+          "ko": 145,
+          "sub": 2200,
+          "dec": 240
         },
         {
           "fighter": "Ilian Bouafia",
-          "moneyline": 184
+          "moneyline": 186,
+          "ko": 370,
+          "sub": 2200,
+          "dec": 650
         },
         {
           "fighter": "Bafode Gassama",
@@ -125,7 +160,7 @@
       "espnId": "600062421",
       "name": "UFC Fight Night: Rodriguez vs. Garcia",
       "source": "BestFightOdds (BetRivers)",
-      "capturedAt": "2026-12-18T07:36:01.955Z",
+      "capturedAt": "2026-12-18T14:35:07.106Z",
       "lines": [
         {
           "fighter": "Steve Garcia",
@@ -141,7 +176,7 @@
       "espnId": "600062900",
       "name": "UFC Fight Night: Brady vs. Bonfim",
       "source": "BestFightOdds (FanDuel)",
-      "capturedAt": "2026-12-18T07:36:01.955Z",
+      "capturedAt": "2026-12-18T14:35:07.106Z",
       "lines": [
         {
           "fighter": "Gabriel Bonfim",
