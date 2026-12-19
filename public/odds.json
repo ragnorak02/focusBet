@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-18T20:15:45.781Z",
+  "updatedAt": "2026-12-19T00:58:58.297Z",
   "events": [
     {
       "espnId": "600061422",
       "name": "PFL Lyon: Lapilus vs. McKee",
       "source": "BestFightOdds (FanDuel, Unibet, BetRivers)",
-      "capturedAt": "2026-12-18T20:15:45.781Z",
+      "capturedAt": "2026-12-19T00:58:58.297Z",
       "lines": [
         {
           "fighter": "Mitch McKee",
-          "moneyline": 198,
+          "moneyline": 200,
           "draw": 5000,
           "ko": 470,
           "sub": 3300,
@@ -18,7 +18,7 @@
         },
         {
           "fighter": "Taylor Lapilus",
-          "moneyline": -250,
+          "moneyline": -245,
           "ko": 550,
           "sub": 490,
           "dec": 125,
@@ -26,7 +26,7 @@
         },
         {
           "fighter": "Boris Atangana",
-          "moneyline": -250,
+          "moneyline": -240,
           "draw": 5000,
           "ko": 185,
           "sub": 750,
@@ -41,7 +41,7 @@
         },
         {
           "fighter": "Abdoul Abdouraguimov",
-          "moneyline": -310,
+          "moneyline": -300,
           "draw": 5000,
           "ko": 2000,
           "sub": 145,
@@ -49,7 +49,7 @@
         },
         {
           "fighter": "Andreeas Binder",
-          "moneyline": 240,
+          "moneyline": 245,
           "ko": 550,
           "sub": 1600,
           "dec": 650
@@ -64,7 +64,7 @@
         },
         {
           "fighter": "Oualy Tandia",
-          "moneyline": -245,
+          "moneyline": -235,
           "ko": 210,
           "sub": 2000,
           "dec": 160
@@ -85,6 +85,14 @@
           "dec": 650
         },
         {
+          "fighter": "Baris Adiguzel",
+          "moneyline": -148
+        },
+        {
+          "fighter": "Jack Cartwright",
+          "moneyline": 106
+        },
+        {
           "fighter": "Bafode Gassama",
           "moneyline": -340
         },
@@ -99,14 +107,6 @@
         {
           "fighter": "Dean Garnett",
           "moneyline": 184
-        },
-        {
-          "fighter": "Baris Adiguzel",
-          "moneyline": -148
-        },
-        {
-          "fighter": "Jack Cartwright",
-          "moneyline": 106
         },
         {
           "fighter": "Luciano Pereira",
@@ -162,7 +162,7 @@
       "espnId": "600062421",
       "name": "UFC Fight Night: Rodriguez vs. Garcia",
       "source": "BestFightOdds (BetRivers)",
-      "capturedAt": "2026-12-18T20:15:45.781Z",
+      "capturedAt": "2026-12-19T00:58:58.297Z",
       "lines": [
         {
           "fighter": "Steve Garcia",
@@ -178,7 +178,7 @@
       "espnId": "600062900",
       "name": "UFC Fight Night: Brady vs. Bonfim",
       "source": "BestFightOdds (FanDuel)",
-      "capturedAt": "2026-12-18T20:15:45.781Z",
+      "capturedAt": "2026-12-19T00:58:58.297Z",
       "lines": [
         {
           "fighter": "Gabriel Bonfim",
