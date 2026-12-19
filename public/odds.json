@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-19T00:58:58.297Z",
+  "updatedAt": "2026-12-19T07:17:16.985Z",
   "events": [
     {
       "espnId": "600061422",
       "name": "PFL Lyon: Lapilus vs. McKee",
       "source": "BestFightOdds (FanDuel, Unibet, BetRivers)",
-      "capturedAt": "2026-12-19T00:58:58.297Z",
+      "capturedAt": "2026-12-19T07:17:16.985Z",
       "lines": [
         {
           "fighter": "Mitch McKee",
@@ -43,16 +43,16 @@
           "fighter": "Abdoul Abdouraguimov",
           "moneyline": -300,
           "draw": 5000,
-          "ko": 2000,
-          "sub": 145,
-          "dec": 190
+          "ko": 1900,
+          "sub": 140,
+          "dec": 200
         },
         {
           "fighter": "Andreeas Binder",
           "moneyline": 245,
           "ko": 550,
-          "sub": 1600,
-          "dec": 650
+          "sub": 1500,
+          "dec": 700
         },
         {
           "fighter": "Alex Lohore",
@@ -102,11 +102,11 @@
         },
         {
           "fighter": "Bryce Meredith",
-          "moneyline": -220
+          "moneyline": -260
         },
         {
           "fighter": "Dean Garnett",
-          "moneyline": 184
+          "moneyline": 215
         },
         {
           "fighter": "Luciano Pereira",
@@ -118,11 +118,11 @@
         },
         {
           "fighter": "Adam Meskini",
-          "moneyline": 150
+          "moneyline": 140
         },
         {
           "fighter": "Brandon Brachet",
-          "moneyline": -178
+          "moneyline": -168
         },
         {
           "fighter": "Ciaran Clarke",
@@ -162,7 +162,7 @@
       "espnId": "600062421",
       "name": "UFC Fight Night: Rodriguez vs. Garcia",
       "source": "BestFightOdds (BetRivers)",
-      "capturedAt": "2026-12-19T00:58:58.297Z",
+      "capturedAt": "2026-12-19T07:17:16.985Z",
       "lines": [
         {
           "fighter": "Steve Garcia",
@@ -178,7 +178,7 @@
       "espnId": "600062900",
       "name": "UFC Fight Night: Brady vs. Bonfim",
       "source": "BestFightOdds (FanDuel)",
-      "capturedAt": "2026-12-19T00:58:58.297Z",
+      "capturedAt": "2026-12-19T07:17:16.985Z",
       "lines": [
         {
           "fighter": "Gabriel Bonfim",
