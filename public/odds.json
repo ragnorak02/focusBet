@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-23T00:05:21.330Z",
+  "updatedAt": "2026-12-26T12:13:57.682Z",
   "events": [
     {
       "espnId": "600062421",
       "name": "UFC Fight Night: Rodriguez vs. Garcia",
-      "source": "BestFightOdds (BetRivers)",
-      "capturedAt": "2026-12-23T00:05:21.330Z",
+      "source": "BestFightOdds (FanDuel)",
+      "capturedAt": "2026-12-26T12:13:57.682Z",
       "lines": [
         {
           "fighter": "Steve Garcia",
-          "moneyline": -124
+          "moneyline": -140
         },
         {
           "fighter": "Yair Rodriguez",
-          "moneyline": -108
+          "moneyline": 110
         }
       ]
     },
@@ -21,7 +21,7 @@
       "espnId": "600062900",
       "name": "UFC Fight Night: Brady vs. Bonfim",
       "source": "BestFightOdds (FanDuel)",
-      "capturedAt": "2026-12-23T00:05:21.330Z",
+      "capturedAt": "2026-12-26T12:13:57.682Z",
       "lines": [
         {
           "fighter": "Gabriel Bonfim",
@@ -37,7 +37,7 @@
       "espnId": "600062420",
       "name": "UFC Fight Night: Salkilld vs. Saint Denis",
       "source": "BestFightOdds (FanDuel)",
-      "capturedAt": "2026-12-23T00:05:21.330Z",
+      "capturedAt": "2026-12-26T12:13:57.682Z",
       "lines": [
         {
           "fighter": "Benoit Saint-Denis",
